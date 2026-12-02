@@ -1,0 +1,13 @@
+$ python kiem_tra.py
+ĐẠT      | tổng điểm (đệ quy)
+ĐẠT      | đếm hóa đơn lớn (đệ quy)
+ĐẠT      | hóa đơn lớn nhất (đệ quy)
+ĐẠT      | không làm đổi lịch sử
+ĐẠT      | thêm hóa đơn và dữ liệu sai
+ĐẠT      | lịch sử 500 hóa đơn
+ĐẠT      | chạy thử main.py với các thao tác mẫu
+Kết quả: 7/7 mục đạt
+
+Kiểm tra bổ sung:
+150 bộ lịch sử đối chiếu độc lập; biên tiền 1.000/5.000.000; biên hạng thẻ; không đổi lịch sử: ĐẠT.
+AST: ba hàm tính toán không dùng vòng lặp/comprehension. EOF thoát sạch: ĐẠT.
